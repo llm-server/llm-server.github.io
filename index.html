@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LLM Server Controller v0.2.1 — Удобный интерфейс для llama.cpp</title>    
-    
+    <title>LLM Server Controller v0.2.2 — Удобный интерфейс для llama.cpp</title>
+
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -34,7 +34,7 @@
     <header class="relative overflow-hidden bg-slate-900 border-b border-slate-800 py-16 sm:py-24">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <span data-i18n="heroBadge" class="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium bg-indigo-500/10 text-indigo-400 rounded-full border border-indigo-500/20 mb-4">
-                🚀 Крупный релиз: v0.2.1 · MIT Лицензия
+                🚀 Обновление: v0.2.2 · MIT Лицензия
             </span>
             <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-200 to-indigo-400">
                 LLM Server Controller
@@ -43,30 +43,29 @@
                 Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером <code class="text-indigo-400 bg-slate-950 px-1.5 py-0.5 rounded border border-slate-800">llama-server</code>, интерактивным llama-cli, бенчмарками, менеджером моделей и поиском по HuggingFace.
             </p>
             <div class="mt-10 flex flex-wrap justify-center gap-4">
-                <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.1.exe/download" class="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 font-semibold rounded-lg shadow-lg shadow-indigo-600/20 transition duration-200 text-white flex items-center gap-2">
-                    <span data-i18n="btnWinDownload">📥 Скачать v0.2.1 для Windows (.exe)</span>
+                <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.2.exe/download" class="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 font-semibold rounded-lg shadow-lg shadow-indigo-600/20 transition duration-200 text-white flex items-center gap-2">
+                    <span data-i18n="btnWinDownload">📥 Скачать v0.2.2 для Windows (.exe)</span>
                 </a>
                 <a href="https://www.youtube.com/watch?v=575w4Syr5q0&list=PLa3OFUyLHWeU&pp=sAgC" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-red-600/20 hover:bg-red-600/30 font-semibold rounded-lg border border-red-500/30 transition duration-200 text-red-300 flex items-center gap-2">
                     <span data-i18n="btnYouTube">▶️ Видеоуроки на YouTube</span>
                 </a>
-              
                 <a href="https://github.com/dmitrymaxs/LLM_Server_Controller" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 bg-slate-800 hover:bg-slate-700 font-semibold rounded-lg border border-slate-700 transition duration-200 text-slate-200 flex items-center gap-2">
-                    <span>🐙 GitHub</span>
+                    <span data-i18n="btnStarGithub">⭐ Поставить звезду на GitHub</span>
                 </a>
             </div>
 
-            <!-- Linux downloads -->
+            <!-- OS downloads -->
             <div class="mt-6 flex flex-wrap justify-center items-center gap-3">
-                 <span class="text-sm text-slate-500">📥 Windows (v0.2.1):</span>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.1/LLMServerController.exe" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">.exe</a>
-                <span class="text-sm text-slate-500">🐧 Linux (v0.2.1):</span>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.deb" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
+                <span class="text-sm text-slate-500">🪟 Windows (v0.2.2):</span>
+                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController.exe" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">.exe</a>
+                <span class="text-sm text-slate-500">🐧 Linux (v0.2.2):</span>
+                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.deb" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
                     .deb
                 </a>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.rpm" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
+                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.rpm" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
                     .rpm
                 </a>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.tar.gz" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
+                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.tar.gz" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-sm font-medium rounded-lg border border-slate-700 transition duration-200 text-slate-200">
                     .tar.gz
                 </a>
             </div>
@@ -76,10 +75,10 @@
 
     <!-- Main Content -->
     <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20 flex-grow">
-        
+
         <!-- Features Grid -->
         <section>
-            <h2 data-i18n="featuresTitle" class="text-2xl sm:text-3xl font-bold text-center mb-12">Основные возможности v0.2.1</h2>
+            <h2 data-i18n="featuresTitle" class="text-2xl sm:text-3xl font-bold text-center mb-12">Основные возможности v0.2.2</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
                     <div data-i18n="f1Title" class="text-indigo-500 font-bold text-lg mb-2">💬 Интерактивный llama-cli</div>
@@ -108,6 +107,22 @@
             </div>
         </section>
 
+        <!-- GitHub Star Callout -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="space-y-2">
+                <div data-i18n="starBadge" class="inline-flex items-center gap-2 text-xs font-semibold px-2.5 py-0.5 bg-amber-500/10 text-amber-300 border border-amber-500/20 rounded-full">
+                    ⭐ Поддержка проекта
+                </div>
+                <h2 data-i18n="starTitle" class="text-2xl font-bold text-white">Нравится проект? Поставьте звезду на GitHub</h2>
+                <p data-i18n="starDesc" class="text-slate-400 text-sm max-w-xl">
+                    Звезда на GitHub помогает развитию LLM Server Controller и делает инструмент заметнее для других пользователей локальных моделей.
+                </p>
+            </div>
+            <a href="https://github.com/dmitrymaxs/LLM_Server_Controller" target="_blank" rel="noopener noreferrer" class="shrink-0 px-6 py-3.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold rounded-lg shadow-lg shadow-amber-500/20 transition flex items-center gap-2 text-sm">
+                <span data-i18n="starBtn">⭐ Поставить звезду на GitHub</span>
+            </a>
+        </section>
+
         <!-- YouTube Video Section -->
         <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="space-y-3">
@@ -129,38 +144,49 @@
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
                 <div>
                     <h2 data-i18n="releasesTitle" class="text-2xl font-bold">История релизов</h2>
-                    <p data-i18n="releasesSubtitle" class="text-slate-400 text-sm mt-1">Выберите необходимую версию или архив релиза</p>
+                    <p data-i18n="releasesSubtitle" class="text-slate-400 text-sm mt-1">Выберите необходимую версию, архив релиза или документацию README</p>
                 </div>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases" target="_blank" rel="noopener noreferrer" class="self-start sm:self-auto text-xs font-semibold px-3 py-2 bg-indigo-600/20 text-indigo-400 hover:bg-indigo-600/30 rounded-lg border border-indigo-500/30 transition">
-                    <span data-i18n="allReleasesGithub">Все релизы на GitHub →</span>
-                </a>
+                <div class="flex flex-wrap gap-2">
+                    <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold px-3 py-2 bg-slate-800 text-slate-300 hover:bg-slate-700 rounded-lg border border-slate-700 transition">
+                        <span data-i18n="readmeLink">📄 README.md</span>
+                    </a>
+                    <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold px-3 py-2 bg-indigo-600/20 text-indigo-400 hover:bg-indigo-600/30 rounded-lg border border-indigo-500/30 transition">
+                        <span data-i18n="allReleasesGithub">Все релизы на GitHub →</span>
+                    </a>
+                </div>
             </div>
 
             <div class="space-y-6">
-                <!-- Release v0.2.1 -->
+                <!-- Release v0.2.2 -->
                 <div class="bg-slate-900 p-5 rounded-xl border border-slate-800 space-y-4">
                     <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
                         <div class="flex items-center gap-3">
-                            <span class="text-lg font-bold text-white">v0.2.1</span>
+                            <span class="text-lg font-bold text-white">v0.2.2</span>
                             <span data-i18n="badgeLatest" class="text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-0.5 rounded-full font-medium">Актуальный релиз</span>
                         </div>
-                        <span class="text-xs text-slate-500">November 2026</span>
+                        <span class="text-xs text-slate-500">December 2026</span>
                     </div>
-                    <p data-i18n="v021Summary" class="text-sm text-slate-300 font-medium">Главное обновление приложения:</p>
-                    <ul data-i18n="v021List" class="text-sm text-slate-300 space-y-1.5 list-disc pl-5">
-                        <li><strong>Интерактивный llama-cli:</strong> Запуск чата прямо во встроенном терминале без поднятия сервера, раздельные группы параметров для промптов и генерации, предпросмотр команды.</li>
-                        <li><strong>Продвинутый llama-bench:</strong> Пакетные тесты производительности с поддержкой списков значений через запятую, экспорт результатов в .txt и история последних замеров.</li>
-                        <li><strong>Менеджер моделей:</strong> Поиск и прямое скачивание файлов .gguf с HuggingFace Hub.</li>
-                        <li><strong>Система статусов и версий:</strong> Живой опрос версии и цветовой индикатор работы сервера.</li>
+                    <p data-i18n="v022Summary" class="text-sm text-slate-300 font-medium">Изменения версии v0.2.2 (сверьте список изменений в README.md и теге релиза):</p>
+                    <ul data-i18n="v022List" class="text-sm text-slate-300 space-y-1.5 list-disc pl-5">
+                        <li><strong>Обновления и исправления v0.2.2:</strong> Подробный список нововведений и исправлений публикуется в <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> и на странице релиза <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2</a>.</li>
                     </ul>
                     <div class="flex flex-wrap gap-2 pt-2">
-                        <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.1.exe/download" class="text-xs px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded flex items-center gap-1 transition">🪟 Windows Setup (.exe) — SourceForge</a>
-                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.1/LLMServerController.exe" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">🪟 GitHub Direct (.exe)</a>
-                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.deb" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">.deb</a>
-                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.rpm" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">.rpm</a>
-                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.0/LLMServerController-Linux-v0.2.1.tar.gz" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">.tar.gz</a>
-                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.1" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-400 rounded transition">GitHub Tag</a>
+                        <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.2.exe/download" class="text-xs px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded flex items-center gap-1 transition">🪟 Windows Setup (.exe) — SourceForge</a>
+                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController.exe" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">🪟 GitHub Direct (.exe)</a>
+                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.deb" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">🐧 Linux .deb</a>
+                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.rpm" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">🐧 Linux .rpm</a>
+                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/download/v0.2.2/LLMServerController-Linux-v0.2.2.tar.gz" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded transition">🐧 Linux .tar.gz</a>
+                        <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-xs px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-400 rounded transition">GitHub Release v0.2.2</a>
                     </div>
+                </div>
+
+                <!-- Release v0.2.1 -->
+                <div class="bg-slate-900/70 p-5 rounded-xl border border-slate-800/90 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-2">
+                        <span class="text-base font-bold text-slate-200">v0.2.1</span>
+                        <span class="text-xs text-slate-500">November 2026</span>
+                    </div>
+                    <p data-i18n="v021Summary" class="text-sm text-slate-400">Интерактивный llama-cli во встроенном терминале, пакетные тесты llama-bench с экспортом в .txt, менеджер моделей с поиском по HuggingFace Hub и живой опрос версии сервера.</p>
                 </div>
 
                 <!-- Release v0.2.0 -->
@@ -237,12 +263,11 @@
             <div>
                 © 2026 Dmitry Maksimov. <span data-i18n="mitLicense">Проект распространяется под лицензией MIT.</span>
             </div>
-            <div class="flex gap-4">
+            <div class="flex flex-wrap gap-4">
                 <a href="https://t.me/Secret_Archives_Team" class="hover:text-slate-300 transition"><span data-i18n="tgChannel">Телеграм-канал</span></a>
                 <a href="https://www.youtube.com/watch?v=575w4Syr5q0&list=PLa3OFUyLHWeU&pp=sAgC" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">YouTube</a>
                 <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases" class="hover:text-slate-300 transition"><span data-i18n="footerReleases">Релизы</span></a>
-                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition">GitHub</a>
-               
+                <a href="https://github.com/dmitrymaxs/LLM_Server_Controller" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300 transition"><span data-i18n="footerStar">⭐ Звезда на GitHub</span></a>
             </div>
         </div>
     </footer>
@@ -251,12 +276,16 @@
     <script>
         const translations = {
             ru: {
-                heroBadge: "🚀 Крупный релиз: v0.2.1 · MIT Лицензия",
+                heroBadge: "🚀 Обновление: v0.2.2 · MIT Лицензия",
                 heroSubtitle: "Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером llama-server, интерактивным llama-cli, бенчмарками, менеджером моделей и поиском по HuggingFace.",
-                btnWinDownload: "📥 Скачать v0.2.1 для Windows (.exe)",
+                btnWinDownload: "📥 Скачать v0.2.2 для Windows (.exe)",
                 btnYouTube: "▶️ Видеоуроки на YouTube",
-                btnSupport: "☕ Поддержать",
-                featuresTitle: "Основные возможности v0.2.1",
+                btnStarGithub: "⭐ Поставить звезду на GitHub",
+                starBadge: "⭐ Поддержка проекта",
+                starTitle: "Нравится проект? Поставьте звезду на GitHub",
+                starDesc: "Звезда на GitHub помогает развитию LLM Server Controller и делает инструмент заметнее для других пользователей локальных моделей.",
+                starBtn: "⭐ Поставить звезду на GitHub",
+                featuresTitle: "Основные возможности v0.2.2",
                 f1Title: "💬 Интерактивный llama-cli",
                 f1Desc: "Запуск чата прямо во встроенном терминале без поднятия сервера, раздельные группы параметров для промптов и генерации, предпросмотр команды.",
                 f2Title: "📊 Продвинутый llama-bench",
@@ -273,14 +302,13 @@
                 ytDesc: "Узнайте, как эффективно настраивать контроллер, запускать тесты через llama-bench и работать с интерактивным llama-cli.",
                 ytBtn: "Смотреть видеоуроки →",
                 releasesTitle: "История релизов",
-                releasesSubtitle: "Выберите необходимую версию или архив релиза",
+                releasesSubtitle: "Выберите необходимую версию, архив релиза или документацию README",
+                readmeLink: "📄 README.md",
                 allReleasesGithub: "Все релизы на GitHub →",
                 badgeLatest: "Актуальный релиз",
-                v021Summary: "Главное обновление приложения:",
-                v021List: `<li><strong>Интерактивный llama-cli:</strong> Запуск чата прямо во встроенном терминале без поднятия сервера, раздельные группы параметров для промптов и генерации, предпросмотр команды.</li>
-                           <li><strong>Продвинутый llama-bench:</strong> Пакетные тесты производительности с поддержкой списков значений через запятую, экспорт результатов в .txt и история последних замеров.</li>
-                           <li><strong>Менеджер моделей:</strong> Поиск и прямое скачивание файлов .gguf с HuggingFace Hub.</li>
-                           <li><strong>Система статусов и версий:</strong> Живой опрос версии и цветовой индикатор работы сервера.</li>`,
+                v022Summary: "Изменения версии v0.2.2 (сверьте список изменений в README.md и теге релиза):",
+                v022List: `<li><strong>Обновления и исправления v0.2.2:</strong> Подробный список нововведений и исправлений публикуется в <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> и на странице релиза <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2</a>.</li>`,
+                v021Summary: "Интерактивный llama-cli во встроенном терминале, пакетные тесты llama-bench с экспортом в .txt, менеджер моделей с поиском по HuggingFace Hub и живой опрос версии сервера.",
                 v020Summary: "Добавлен менеджер моделей с поиском по HuggingFace, встроенный системный терминал и система опроса версий llama-server.",
                 qsTitle: "Быстрый запуск",
                 step1: "Шаг 1",
@@ -299,15 +327,20 @@
                 gpuDesc: "Приложение поддерживает любые графические процессоры благодаря глубокой интеграции с экосистемой:",
                 mitLicense: "Проект распространяется под лицензией MIT.",
                 tgChannel: "Телеграм-канал",
-                footerReleases: "Релизы"
+                footerReleases: "Релизы",
+                footerStar: "⭐ Звезда на GitHub"
             },
             en: {
-                heroBadge: "🚀 Major Release: v0.2.1 · MIT License",
+                heroBadge: "🚀 Release: v0.2.2 · MIT License",
                 heroSubtitle: "A full-featured desktop GUI application to launch and manage local llama-server instances, interactive llama-cli, benchmarks, model manager, and HuggingFace Hub search.",
-                btnWinDownload: "📥 Download v0.2.1 for Windows (.exe)",
+                btnWinDownload: "📥 Download v0.2.2 for Windows (.exe)",
                 btnYouTube: "▶️ YouTube Tutorials",
-                btnSupport: "☕ Donate / Support",
-                featuresTitle: "Key Features in v0.2.1",
+                btnStarGithub: "⭐ Star on GitHub",
+                starBadge: "⭐ Support the Project",
+                starTitle: "Like the project? Give it a star on GitHub",
+                starDesc: "A star on GitHub supports LLM Server Controller development and helps other local LLM users discover it.",
+                starBtn: "⭐ Star on GitHub",
+                featuresTitle: "Key Features in v0.2.2",
                 f1Title: "💬 Interactive llama-cli",
                 f1Desc: "Run chat directly in the embedded terminal without starting a server, separate parameter groups for prompts and generation, and command preview.",
                 f2Title: "📊 Advanced llama-bench",
@@ -324,14 +357,13 @@
                 ytDesc: "Learn how to configure the controller, run benchmarks via llama-bench, and use interactive llama-cli.",
                 ytBtn: "Watch Playlist →",
                 releasesTitle: "Release History",
-                releasesSubtitle: "Select a version or download release archives",
+                releasesSubtitle: "Select a version, release archive, or README documentation",
+                readmeLink: "📄 README.md",
                 allReleasesGithub: "All Releases on GitHub →",
                 badgeLatest: "Latest Release",
-                v021Summary: "Major Application Update:",
-                v021List: `<li><strong>Interactive llama-cli:</strong> Run chat directly in the embedded terminal without server overhead, separate parameter groups for prompts and generation, command preview.</li>
-                           <li><strong>Advanced llama-bench:</strong> Batch performance testing with comma-separated lists support, .txt export, and benchmark history.</li>
-                           <li><strong>Model Manager:</strong> Search and directly download .gguf models from HuggingFace Hub.</li>
-                           <li><strong>Status & Versioning:</strong> Live version detection and color status indicator.</li>`,
+                v022Summary: "Changes in v0.2.2 (verify the full changelog in README.md and the release tag):",
+                v022List: `<li><strong>v0.2.2 Updates & Fixes:</strong> Check <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> and the <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2 release tag</a> for exact release notes.</li>`,
+                v021Summary: "Interactive llama-cli in the embedded terminal, batch llama-bench runs with .txt export, model manager with HuggingFace Hub search, and live server version detection.",
                 v020Summary: "Added model manager with HuggingFace search, embedded system terminal, and live llama-server version checking.",
                 qsTitle: "Quick Start Guide",
                 step1: "Step 1",
@@ -350,7 +382,8 @@
                 gpuDesc: "Supports all major GPU platforms thanks to deep integration with the ecosystem:",
                 mitLicense: "Distributed under the MIT License.",
                 tgChannel: "Telegram Channel",
-                footerReleases: "Releases"
+                footerReleases: "Releases",
+                footerStar: "⭐ Star on GitHub"
             }
         };
 
@@ -358,7 +391,6 @@
             document.documentElement.lang = lang;
             localStorage.setItem('preferred_lang', lang);
 
-            // Update UI buttons
             const ruBtn = document.getElementById('lang-ru');
             const enBtn = document.getElementById('lang-en');
 
@@ -370,7 +402,6 @@
                 enBtn.className = "px-3 py-1 rounded-md transition text-slate-400 hover:text-white";
             }
 
-            // Translate elements
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (translations[lang] && translations[lang][key]) {
@@ -379,7 +410,6 @@
             });
         }
 
-        // Initialize language
         document.addEventListener('DOMContentLoaded', () => {
             const savedLang = localStorage.getItem('preferred_lang');
             const browserLang = navigator.language.startsWith('ru') ? 'ru' : 'en';
