@@ -40,7 +40,7 @@
                 LLM Server Controller
             </h1>
             <p data-i18n="heroSubtitle" class="mt-6 text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
-                Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером <code class="text-indigo-400 bg-slate-950 px-1.5 py-0.5 rounded border border-slate-800">llama-server</code>, интерактивным llama-cli, бенчмарками, менеджером моделей и поиском по HuggingFace.
+                Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером <code class="text-indigo-400 bg-slate-950 px-1.5 py-0.5 rounded border border-slate-800">llama-server</code>, чат-агентом с MCP, профилями моделей, оценкой RAM/VRAM, интерактивным llama-cli, бенчмарками и менеджером моделей HuggingFace.
             </p>
             <div class="mt-10 flex flex-wrap justify-center gap-4">
                 <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.2.exe/download" class="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 font-semibold rounded-lg shadow-lg shadow-indigo-600/20 transition duration-200 text-white flex items-center gap-2">
@@ -80,6 +80,18 @@
         <section>
             <h2 data-i18n="featuresTitle" class="text-2xl sm:text-3xl font-bold text-center mb-12">Основные возможности v0.2.2</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+                    <div data-i18n="fMcpTitle" class="text-indigo-500 font-bold text-lg mb-2">🤖 Чат-агент с MCP-инструментами</div>
+                    <p data-i18n="fMcpDesc" class="text-slate-400 text-sm leading-relaxed">Отдельные сессии, прикрепление текстовых файлов, скорость генерации в токенах/с, локальные stdio- и удалённые Streamable HTTP-серверы MCP; перед вызовом инструмента запрашивается подтверждение.</p>
+                </div>
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+                    <div data-i18n="fProfilesTitle" class="text-indigo-500 font-bold text-lg mb-2">💾 Профили запуска для каждой модели</div>
+                    <p data-i18n="fProfilesDesc" class="text-slate-400 text-sm leading-relaxed">Параметры llama-server и дополнительные аргументы сохраняются отдельно и восстанавливаются при выборе модели.</p>
+                </div>
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
+                    <div data-i18n="fResourcesTitle" class="text-indigo-500 font-bold text-lg mb-2">🧠 Оценка ресурсов до запуска</div>
+                    <p data-i18n="fResourcesDesc" class="text-slate-400 text-sm leading-relaxed">Примерный расход RAM и VRAM с учётом GGUF-весов, контекста, параллельных запросов, KV-кэша и распределения слоёв; обнаружение NVIDIA и AMD GPU и предупреждение о возможной нехватке памяти.</p>
+                </div>
                 <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
                     <div data-i18n="f1Title" class="text-indigo-500 font-bold text-lg mb-2">💬 Интерактивный llama-cli</div>
                     <p data-i18n="f1Desc" class="text-slate-400 text-sm leading-relaxed">Запуск чата прямо во встроенном терминале без поднятия сервера, раздельные группы параметров для промптов и генерации, предпросмотр команды.</p>
@@ -166,9 +178,11 @@
                         </div>
                         <span class="text-xs text-slate-500">December 2026</span>
                     </div>
-                    <p data-i18n="v022Summary" class="text-sm text-slate-300 font-medium">Изменения версии v0.2.2 (сверьте список изменений в README.md и теге релиза):</p>
+                    <p data-i18n="v022Summary" class="text-sm text-slate-300 font-medium">Ключевые нововведения версии v0.2.2 (подробности также в README.md и теге релиза):</p>
                     <ul data-i18n="v022List" class="text-sm text-slate-300 space-y-1.5 list-disc pl-5">
-                        <li><strong>Обновления и исправления v0.2.2:</strong> Подробный список нововведений и исправлений публикуется в <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> и на странице релиза <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2</a>.</li>
+                        <li><strong>Чат-агент с MCP-инструментами:</strong> Отдельные сессии, прикрепление текстовых файлов, скорость генерации в токенах/с, локальные stdio- и удалённые Streamable HTTP-серверы MCP; перед вызовом инструмента запрашивается подтверждение.</li>
+                        <li><strong>Профили запуска для каждой модели:</strong> Параметры llama-server и дополнительные аргументы сохраняются отдельно и восстанавливаются при выборе модели.</li>
+                        <li><strong>Оценка ресурсов до запуска:</strong> Примерный расход RAM и VRAM с учётом GGUF-весов, контекста, параллельных запросов, KV-кэша и распределения слоёв; обнаружение NVIDIA и AMD GPU и предупреждение о возможной нехватке памяти.</li>
                     </ul>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <a href="https://sourceforge.net/projects/llm-server-controller/files/LLMServerController_v0.2.2.exe/download" class="text-xs px-3 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded flex items-center gap-1 transition">🪟 Windows Setup (.exe) — SourceForge</a>
@@ -277,7 +291,7 @@
         const translations = {
             ru: {
                 heroBadge: "🚀 Обновление: v0.2.2 · MIT Лицензия",
-                heroSubtitle: "Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером llama-server, интерактивным llama-cli, бенчмарками, менеджером моделей и поиском по HuggingFace.",
+                heroSubtitle: "Полнофункциональное настольное приложение для удобного запуска и управления локальным сервером llama-server, чат-агентом с MCP, профилями моделей, оценкой RAM/VRAM, интерактивным llama-cli, бенчмарками и менеджером моделей HuggingFace.",
                 btnWinDownload: "📥 Скачать v0.2.2 для Windows (.exe)",
                 btnYouTube: "▶️ Видеоуроки на YouTube",
                 btnStarGithub: "⭐ Поставить звезду на GitHub",
@@ -286,6 +300,12 @@
                 starDesc: "Звезда на GitHub помогает развитию LLM Server Controller и делает инструмент заметнее для других пользователей локальных моделей.",
                 starBtn: "⭐ Поставить звезду на GitHub",
                 featuresTitle: "Основные возможности v0.2.2",
+                fMcpTitle: "🤖 Чат-агент с MCP-инструментами",
+                fMcpDesc: "Отдельные сессии, прикрепление текстовых файлов, скорость генерации в токенах/с, локальные stdio- и удалённые Streamable HTTP-серверы MCP; перед вызовом инструмента запрашивается подтверждение.",
+                fProfilesTitle: "💾 Профили запуска для каждой модели",
+                fProfilesDesc: "Параметры llama-server и дополнительные аргументы сохраняются отдельно и восстанавливаются при выборе модели.",
+                fResourcesTitle: "🧠 Оценка ресурсов до запуска",
+                fResourcesDesc: "Примерный расход RAM и VRAM с учётом GGUF-весов, контекста, параллельных запросов, KV-кэша и распределения слоёв; обнаружение NVIDIA и AMD GPU и предупреждение о возможной нехватке памяти.",
                 f1Title: "💬 Интерактивный llama-cli",
                 f1Desc: "Запуск чата прямо во встроенном терминале без поднятия сервера, раздельные группы параметров для промптов и генерации, предпросмотр команды.",
                 f2Title: "📊 Продвинутый llama-bench",
@@ -306,8 +326,10 @@
                 readmeLink: "📄 README.md",
                 allReleasesGithub: "Все релизы на GitHub →",
                 badgeLatest: "Актуальный релиз",
-                v022Summary: "Изменения версии v0.2.2 (сверьте список изменений в README.md и теге релиза):",
-                v022List: `<li><strong>Обновления и исправления v0.2.2:</strong> Подробный список нововведений и исправлений публикуется в <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> и на странице релиза <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2</a>.</li>`,
+                v022Summary: "Ключевые нововведения версии v0.2.2 (подробности также в README.md и теге релиза):",
+                v022List: `<li><strong>Чат-агент с MCP-инструментами:</strong> Отдельные сессии, прикрепление текстовых файлов, скорость генерации в токенах/с, локальные stdio- и удалённые Streamable HTTP-серверы MCP; перед вызовом инструмента запрашивается подтверждение.</li>
+                           <li><strong>Профили запуска для каждой модели:</strong> Параметры llama-server и дополнительные аргументы сохраняются отдельно и восстанавливаются при выборе модели.</li>
+                           <li><strong>Оценка ресурсов до запуска:</strong> Примерный расход RAM и VRAM с учётом GGUF-весов, контекста, параллельных запросов, KV-кэша и распределения слоёв; обнаружение NVIDIA и AMD GPU и предупреждение о возможной нехватке памяти.</li>`,
                 v021Summary: "Интерактивный llama-cli во встроенном терминале, пакетные тесты llama-bench с экспортом в .txt, менеджер моделей с поиском по HuggingFace Hub и живой опрос версии сервера.",
                 v020Summary: "Добавлен менеджер моделей с поиском по HuggingFace, встроенный системный терминал и система опроса версий llama-server.",
                 qsTitle: "Быстрый запуск",
@@ -332,7 +354,7 @@
             },
             en: {
                 heroBadge: "🚀 Release: v0.2.2 · MIT License",
-                heroSubtitle: "A full-featured desktop GUI application to launch and manage local llama-server instances, interactive llama-cli, benchmarks, model manager, and HuggingFace Hub search.",
+                heroSubtitle: "A full-featured desktop GUI application to launch and manage local llama-server instances, an MCP chat agent, per-model profiles, RAM/VRAM estimation, interactive llama-cli, benchmarks, and HuggingFace model management.",
                 btnWinDownload: "📥 Download v0.2.2 for Windows (.exe)",
                 btnYouTube: "▶️ YouTube Tutorials",
                 btnStarGithub: "⭐ Star on GitHub",
@@ -341,6 +363,12 @@
                 starDesc: "A star on GitHub supports LLM Server Controller development and helps other local LLM users discover it.",
                 starBtn: "⭐ Star on GitHub",
                 featuresTitle: "Key Features in v0.2.2",
+                fMcpTitle: "🤖 Chat Agent with MCP Tools",
+                fMcpDesc: "Separate sessions, text file attachments, generation speed in tokens/s, local stdio and remote Streamable HTTP MCP servers; confirmation requested before tool execution.",
+                fProfilesTitle: "💾 Per-Model Launch Profiles",
+                fProfilesDesc: "llama-server parameters and extra arguments are saved separately and restored automatically when selecting a model.",
+                fResourcesTitle: "🧠 Pre-Launch Resource Estimation",
+                fResourcesDesc: "Estimated RAM and VRAM usage accounting for GGUF weights, context, parallel requests, KV cache, and layer offloading; NVIDIA and AMD GPU detection with out-of-memory warnings.",
                 f1Title: "💬 Interactive llama-cli",
                 f1Desc: "Run chat directly in the embedded terminal without starting a server, separate parameter groups for prompts and generation, and command preview.",
                 f2Title: "📊 Advanced llama-bench",
@@ -361,8 +389,10 @@
                 readmeLink: "📄 README.md",
                 allReleasesGithub: "All Releases on GitHub →",
                 badgeLatest: "Latest Release",
-                v022Summary: "Changes in v0.2.2 (verify the full changelog in README.md and the release tag):",
-                v022List: `<li><strong>v0.2.2 Updates & Fixes:</strong> Check <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">README.md</a> and the <a href="https://github.com/dmitrymaxs/LLM_Server_Controller/releases/tag/v0.2.2" target="_blank" rel="noopener noreferrer" class="text-indigo-400 underline">v0.2.2 release tag</a> for exact release notes.</li>`,
+                v022Summary: "Key highlights in v0.2.2 (see also README.md and the release tag):",
+                v022List: `<li><strong>Chat Agent with MCP Tools:</strong> Separate sessions, text file attachments, generation speed in tokens/s, local stdio and remote Streamable HTTP MCP servers; confirmation requested before tool execution.</li>
+                           <li><strong>Per-Model Launch Profiles:</strong> llama-server parameters and extra arguments are saved separately and restored when selecting a model.</li>
+                           <li><strong>Pre-Launch Resource Estimation:</strong> Estimated RAM and VRAM usage accounting for GGUF weights, context, parallel requests, KV cache, and layer offloading; NVIDIA and AMD GPU detection with memory shortage warnings.</li>`,
                 v021Summary: "Interactive llama-cli in the embedded terminal, batch llama-bench runs with .txt export, model manager with HuggingFace Hub search, and live server version detection.",
                 v020Summary: "Added model manager with HuggingFace search, embedded system terminal, and live llama-server version checking.",
                 qsTitle: "Quick Start Guide",
